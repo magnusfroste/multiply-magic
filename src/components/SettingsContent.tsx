@@ -41,7 +41,7 @@ export function SettingsContent({
   return (
     <div className="p-4">
       <div className="mb-6">
-        <div className="flex items-center justify-between mb-2">
+        <div className="flex flex-wrap items-center justify-between gap-x-2 mb-2">
           <h3 className="text-lg font-semibold">Multiplication Tables</h3>
           <div className="flex gap-2">
             <Button

@@ -7,6 +7,7 @@ import { ScoreDisplay } from "@/components/ScoreDisplay";
 import {
   Sheet,
   SheetContent,
+  SheetTitle,
   SheetTrigger,
 } from "@/components/ui/sheet";
 import { SettingsContent } from "@/components/SettingsContent";
@@ -116,6 +117,7 @@ export function GameHeader({
               </Button>
             </SheetTrigger>
             <SheetContent>
+              <SheetTitle className="sr-only">Settings</SheetTitle>
               <SettingsContent
                 selectedTables={selectedTables}
                 onTableToggle={onTableToggle}
